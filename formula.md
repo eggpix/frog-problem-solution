@@ -64,4 +64,8 @@ $$j_n=\sum_{x=1}^{n}\frac{1}{x}$$
 
 ## Final Result
 
+Below is the fully simplified equation:
+
 ### $$j_n=\sum_{x=1}^{n}\frac{1}{x}$$
+
+This equation is equivalent to the harmonic series, commonly written as $H_n$
