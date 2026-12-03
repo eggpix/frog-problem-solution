@@ -2,7 +2,7 @@
 
 ## Self-Referential Frog Problem Equation
 
-This equation is the mathematical representation of the function `avg_jumps(num)` in [recursive_solver.py](recursive_solver.py).
+This equation is the mathematical representation of the function `avg_jumps(num)` in [recursive_solver.py](scripts/recursive_solver.py).
 
 ### $$j_n=1+\sum_{x=1}^{n-1}\frac{j_x}{n}$$
 

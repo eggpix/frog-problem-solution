@@ -23,7 +23,7 @@ Inputting a value of 11 for each remaining position, we get a value of 3.02, whi
 
 ### Assigning Values to Lily Pads
 
-The first step is to understand what each lily pad represents. Though they are distinguished in the problem explanation, the two ends of the river bank effectivey function as lily pads and can be represented the same way. We can imagine the frog starting on the first of 12 lily pads rather than one end of a river, and our problem still functions identically.
+The first step is to understand what each lily pad represents. Though they are distinguished in the problem explanation, the two ends of the river bank effectively function as lily pads and can be represented the same way. We can imagine the frog starting on the first of 12 lily pads rather than one end of a river, and our problem still functions identically.
 
 This allows us to better understand how a solution can be generalized to any $n$ number of lily pads. We can imagine each lily pad holding its own unique value which equals the expected number of jumps to reach the final lily pad.
 
@@ -47,9 +47,9 @@ $$j_n=1+\sum_{x=1}^{n-1}\frac{j_x}{n}$$
 
 ### Simplifying the Equation
 
-We've successfully written a formula for the sequence and determined the expected jumps for a 10-lily-pad river bank gap, but we're not done yet. The problem state's we need the formula for a **non-self-referential relation** to be a valid solution. See [formula.md](formula.md) to learn how we can simplify our equation to remove recurrence.
+We've successfully written a formula for the sequence and determined the expected jumps for a 10-lily-pad river bank gap, but we're not done yet. The problem states we need the formula for a **non-self-referential relation** to be a valid solution. See [formula.md](formula.md) to learn how we can simplify our equation to remove recurrence.
 
 ### Python Scripts
 
 - A quick way to estimate the answer to requirement #1 is to simulate many random trials and return the average number of jumps. You can do this by running [simulation.py](scripts/simulation.py).
-- An implementation of a recursive algorithm can be found in [recursive_solver.py](scripts/recursive_solver.py). This produces an exact result, but does not adequately fulfill requirement #2 since it requires a **non-reccurent formula**.
+- An implementation of a recursive algorithm can be found in [recursive_solver.py](scripts/recursive_solver.py). This produces a precise result, but does not adequately fulfill requirement #2 since it requires a **non-recurrent formula**.
